@@ -1,0 +1,157 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+
+header {
+
+    border: 1px black;
+    background-color: black;
+    border-radius: 1px;
+    display: flex;
+}
+
+.sel {
+    height: 40px;
+    margin-top: 9px;
+    background-color: black;
+    color: white;
+}
+
+.rasm {
+    margin-top: 9px;
+}
+
+.dex {
+    border: 2px solid yellow;
+    background-color: yellow;
+    color: black;
+    height: 60px;
+    text-align: center;
+    width: 100px;
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+.pubg {
+    margin-left: 90%;
+}
+
+.iteam {
+    position: absolute;
+    left: 73%;
+    gap: 30px;
+    display: flex;
+    justify-content: flex-end;
+}
+
+.selt {
+    background-color: rgb(85, 84, 84);
+    color: white;
+}
+
+.nav {
+    border: 0px solid rgb(85, 84, 84);
+    height: 40px;
+    width: 100%;
+    background-color: rgb(85, 84, 84);
+    color: white;
+}
+
+ul {
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    padding: 0.5%;
+}
+
+a {
+    list-style-type: none;
+    text-decoration: none;
+    color: white;
+}
+
+
+
+.box {
+    height: 80vh;
+    /* balandligi */
+    background-image: url(026b441a88dfc0194633755f033f7f553dfded55.png);
+    /* rasm nomi va yo‘li */
+    background-size: cover;
+    /* rasmni divga to‘liq joylashtiradi */
+    background-position: center;
+    /* markazga joylash */
+    background-repeat: no-repeat;
+    /* takrorlanmasin */
+
+}
+
+.smolbox {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-bottom: 100px;
+
+}
+
+.one {
+    border: 2px solid;
+    margin: auto;
+    height: 60px;
+    width: 150px;
+    text-align: center;
+    margin-top: 280px;
+    font-size: 20px;
+
+}
+
+.con {
+
+    background-color: black;
+    color: white;
+}
+
+.pc {
+
+    color: black;
+    background-color: yellow;
+
+}
+
+p {
+    margin-top: 5%;
+    margin-top: 5.5%;
+    text-align: center;
+}
+
+
+.rosm {
+    color: white;
+    text-align: center;
+    font-size: 37px;
+    margin: auto;
+    border-radius: 10px;
+    border: 0px solid rgba(241, 169, 0, 0.33);
+    background-color: rgba(241, 169, 0, 0.33);
+    height: 100px;
+    width: 700px;
+
+}
+
+footer {
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100px;
+}
+
+.rosmsuka {
+    height: 60px;
+    width: 80px;
+    margin-left: 20px;
+}
